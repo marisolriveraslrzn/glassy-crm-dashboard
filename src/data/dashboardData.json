@@ -1,0 +1,473 @@
+{
+  "kpis": {
+    "totalRevenue": 71673394.0,
+    "totalOrders": 103193,
+    "aov": 694.56,
+    "returnRate": 14.3,
+    "satisfactionScore": 85.7
+  },
+  "monthlyTrend": [
+    {
+      "month": "2022-03",
+      "revenue": 94810.0
+    },
+    {
+      "month": "2022-04",
+      "revenue": 26234520.0
+    },
+    {
+      "month": "2022-05",
+      "revenue": 23953534.0
+    },
+    {
+      "month": "2022-06",
+      "revenue": 21390530.0
+    }
+  ],
+  "topCountries": [
+    {
+      "name": "MAHARASHTRA",
+      "value": 12224770.0
+    },
+    {
+      "name": "KARNATAKA",
+      "value": 9649981.0
+    },
+    {
+      "name": "TELANGANA",
+      "value": 6290128.0
+    },
+    {
+      "name": "UTTAR PRADESH",
+      "value": 6186656.0
+    },
+    {
+      "name": "TAMIL NADU",
+      "value": 5954349.0
+    }
+  ],
+  "topCategories": [
+    {
+      "name": "Set",
+      "value": 35731673.0
+    },
+    {
+      "name": "kurta",
+      "value": 19425870.0
+    },
+    {
+      "name": "Western Dress",
+      "value": 10209590.0
+    },
+    {
+      "name": "Top",
+      "value": 4904066.0
+    },
+    {
+      "name": "Ethnic Dress",
+      "value": 732744.0
+    }
+  ],
+  "recentOrders": [
+    {
+      "id": "407-7086506-4532360",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TAMIL NADU",
+      "status": "Pending",
+      "amount": 330.0
+    },
+    {
+      "id": "403-7681331-8953128",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "UTTAR PRADESH",
+      "status": "Pending",
+      "amount": 301.0
+    },
+    {
+      "id": "403-5461377-2549911",
+      "date": "2022-06-29",
+      "category": "Top",
+      "country": "KARNATAKA",
+      "status": "Pending",
+      "amount": 423.0
+    },
+    {
+      "id": "406-6133797-2628332",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "BIHAR",
+      "status": "Shipped",
+      "amount": 612.0
+    },
+    {
+      "id": "405-1821263-0775503",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "KARNATAKA",
+      "status": "Pending",
+      "amount": 668.0
+    },
+    {
+      "id": "402-5920585-7650768",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 399.0
+    },
+    {
+      "id": "404-7292407-4773918",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "PUNJAB",
+      "status": "Pending",
+      "amount": 533.0
+    },
+    {
+      "id": "405-2193221-5012340",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 735.0
+    },
+    {
+      "id": "404-9701241-4689164",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "MAHARASHTRA",
+      "status": "Shipped",
+      "amount": 1556.0
+    },
+    {
+      "id": "406-5769693-3745905",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "MAHARASHTRA",
+      "status": "Cancelled",
+      "amount": 0.0
+    },
+    {
+      "id": "408-2831734-1721120",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "MAHARASHTRA",
+      "status": "Pending",
+      "amount": 735.0
+    },
+    {
+      "id": "407-8818117-2693907",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 537.0
+    },
+    {
+      "id": "171-6607125-8681155",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TAMIL NADU",
+      "status": "Pending",
+      "amount": 318.0
+    },
+    {
+      "id": "404-1115518-6924343",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "TELANGANA",
+      "status": "Pending",
+      "amount": 1176.0
+    },
+    {
+      "id": "171-7460969-1357944",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "BIHAR",
+      "status": "Pending",
+      "amount": 735.0
+    },
+    {
+      "id": "171-7460969-1357944",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "BIHAR",
+      "status": "Pending",
+      "amount": 799.0
+    },
+    {
+      "id": "404-3899978-2479518",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "TELANGANA",
+      "status": "Shipped",
+      "amount": 599.0
+    },
+    {
+      "id": "408-4134602-8904328",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "MAHARASHTRA",
+      "status": "Cancelled",
+      "amount": 0.0
+    },
+    {
+      "id": "404-9728956-4909956",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "MAHARASHTRA",
+      "status": "Pending",
+      "amount": 665.0
+    },
+    {
+      "id": "403-5452556-1815521",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "UTTAR PRADESH",
+      "status": "Pending",
+      "amount": 301.0
+    },
+    {
+      "id": "407-6882619-7767521",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "TELANGANA",
+      "status": "Shipped",
+      "amount": 999.0
+    },
+    {
+      "id": "408-9071626-7370749",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "MAHARASHTRA",
+      "status": "Pending",
+      "amount": 318.0
+    },
+    {
+      "id": "405-0101297-6145161",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "ODISHA",
+      "status": "Shipped",
+      "amount": 1125.0
+    },
+    {
+      "id": "407-2201526-9034739",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "UTTAR PRADESH",
+      "status": "Shipped",
+      "amount": 545.0
+    },
+    {
+      "id": "408-1861659-5229932",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "ODISHA",
+      "status": "Pending",
+      "amount": 714.0
+    },
+    {
+      "id": "404-8200477-0943519",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "MAHARASHTRA",
+      "status": "Shipped",
+      "amount": 693.0
+    },
+    {
+      "id": "171-1996741-4374731",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "KERALA",
+      "status": "Pending",
+      "amount": 399.0
+    },
+    {
+      "id": "405-3532330-8797944",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "UTTAR PRADESH",
+      "status": "Shipped",
+      "amount": 908.0
+    },
+    {
+      "id": "407-5910122-9080363",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "UTTAR PRADESH",
+      "status": "Cancelled",
+      "amount": 0.0
+    },
+    {
+      "id": "404-0932840-8591531",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "TAMIL NADU",
+      "status": "Shipped",
+      "amount": 1438.0
+    },
+    {
+      "id": "408-6862297-8229144",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "MAHARASHTRA",
+      "status": "Shipped",
+      "amount": 1163.0
+    },
+    {
+      "id": "402-7104601-2248339",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TELANGANA",
+      "status": "Shipped",
+      "amount": 376.0
+    },
+    {
+      "id": "402-0194854-2091528",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "Gujarat",
+      "status": "Shipped",
+      "amount": 432.0
+    },
+    {
+      "id": "171-8349280-1857118",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 735.0
+    },
+    {
+      "id": "408-7475656-4465140",
+      "date": "2022-06-29",
+      "category": "Top",
+      "country": "MAHARASHTRA",
+      "status": "Pending",
+      "amount": 371.0
+    },
+    {
+      "id": "408-6733693-6941941",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "MAHARASHTRA",
+      "status": "Shipped",
+      "amount": 1091.0
+    },
+    {
+      "id": "405-8578296-1389921",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "MAHARASHTRA",
+      "status": "Pending",
+      "amount": 385.0
+    },
+    {
+      "id": "406-2627531-9224328",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 1168.0
+    },
+    {
+      "id": "406-3824357-5717901",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "KERALA",
+      "status": "Pending",
+      "amount": 999.0
+    },
+    {
+      "id": "402-2001702-1125915",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "RAJASTHAN",
+      "status": "Pending",
+      "amount": 1125.0
+    },
+    {
+      "id": "402-0492645-2685952",
+      "date": "2022-06-29",
+      "category": "Western Dress",
+      "country": "KERALA",
+      "status": "Pending",
+      "amount": 735.0
+    },
+    {
+      "id": "171-8215303-5358727",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TAMIL NADU",
+      "status": "Pending",
+      "amount": 318.0
+    },
+    {
+      "id": "171-6145211-3008344",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TAMIL NADU",
+      "status": "Pending",
+      "amount": 431.0
+    },
+    {
+      "id": "403-3463366-6495533",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "TAMIL NADU",
+      "status": "Shipped",
+      "amount": 1137.0
+    },
+    {
+      "id": "171-9088808-5213125",
+      "date": "2022-06-29",
+      "category": "Set",
+      "country": "KARNATAKA",
+      "status": "Shipped",
+      "amount": 999.0
+    },
+    {
+      "id": "404-4284960-0091563",
+      "date": "2022-06-29",
+      "category": "Top",
+      "country": "TAMIL NADU",
+      "status": "Shipped",
+      "amount": 518.0
+    },
+    {
+      "id": "403-9219853-4911569",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "BIHAR",
+      "status": "Pending",
+      "amount": 544.0
+    },
+    {
+      "id": "405-3200898-0900341",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TELANGANA",
+      "status": "Pending",
+      "amount": 458.0
+    },
+    {
+      "id": "405-0284145-3738776",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "TELANGANA",
+      "status": "Cancelled",
+      "amount": 0.0
+    },
+    {
+      "id": "408-8148559-1050745",
+      "date": "2022-06-29",
+      "category": "kurta",
+      "country": "MAHARASHTRA",
+      "status": "Shipped",
+      "amount": 499.0
+    }
+  ]
+}
